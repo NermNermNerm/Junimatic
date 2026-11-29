@@ -8,3 +8,5 @@ Recorded on nexusmods
 * Improved the logic for selecting which Junimos will work with each machine.
 * Fixed a bug that would cause a child to temporarily disappear if the farmer leaves while the child is dangling from a balloon.
 * Updated the Korean translation (Thanks to @nicenonice)
+## 2.2.1
+* Actually fix the Android problem I thought was fixed two versions ago.
