@@ -14,7 +14,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="NermNermNerm.Stardew.LocalizeFromSource" Version="1.4.9" />
+    <PackageReference Include="NermNermNerm.Stardew.LocalizeFromSource" Version="1.4.11" />
     <PackageReference Update="Pathoschild.Stardew.ModBuildConfig" Version="4.4.0" />
   </ItemGroup>
 
