@@ -4,21 +4,21 @@
   "translations": [
     {
       "source": "You've been to the mines I see...  Your grandfather did too, even after his mind began to go.  I worried for him, but there was no stopping him.$0#$b#Then one day he came to me, shaken to the core.  He sobbed 'A big slime ate my friend!' but I know he went to the mines alone...$2#$b#He kept going on like that for several days.  I felt terrible for him, because although *I* knew it wasn't real, it was real enough to him.$0#$b#He never went back to the mines; that was very much for the best.$2",
-      "translation": "Ты, кажется, был в шахтах... Твой дед тоже туда ходил, даже когда его разум начал подводить. Я переживал за него, но его было не остановить.$0#$b#Однажды он пришёл ко мне, потрясённый до глубины души. Он рыдал: 'Большой слизень съел моего друга!' но я знал, что он ходил в шахты один...$2#$b#Он так говорил несколько дней. Мне было его жаль, потому что, хотя я знал, что это не было правдой, для него это было вполне реально.$0#$b#Он больше никогда не возвращался в шахты; и это было к лучшему.$2",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Вижу, шахты тебе уже знакомы... Твой дедушка тоже туда ходил, даже когда голова у него стала уже не та. Я за него волновался, да только его было не удержать.$0#$b#А потом однажды пришёл ко мне сам не свой, весь дрожит. И плачет: «Большой слизень съел моего друга!» Но я ведь знаю, что в шахты он ходил один...$2#$b#Он потом ещё несколько дней твердил одно и то же. Мне было его ужасно жаль: я-то знал, что ничего такого не было, но для него всё было взаправду.$0#$b#Больше он в шахты не спускался. Оно и к лучшему.$2",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "= $ Shiny things $ =",
-      "translation": "= $ Блестящие вещи $ =",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "= $ Блестяшки $ =",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimos won't put items with equal or better quality\nthan these items into machines or shipping bins.",
-      "translation": "Джунимо не будут класть предметы с таким же или лучшим качеством,\nчем эти, в машины или коробки для отправки.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Предметы такого же или лучшего качества, чем эти,\nДжунимо не кладут в машины и ящики для отгрузки.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimos work anywhere",
@@ -28,21 +28,21 @@
     },
     {
       "source": "I wonder what {{arg0}} has been up to...",
-      "translation": "Интересно, что {{arg0}} делал...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Интересно, чем это {{arg0}} там занимается...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Pets sometimes have an uncanny ability to spot missing things!$0#$b#Just last week I lost my favorite milking bucket.  I came across it a few days later and my cat, Muffin, was sleeping in it.$1#$b#Well, I guess she didn't exactly find it for me, but at least she knew where it was!$0",
-      "translation": "Питомцы иногда обладают необычным умением находить потерянные вещи!$0#$b#На прошлой неделе я потерял своё любимое ведро для доения. Несколько дней спустя я его нашёл, а моя кошка, Маффин, спала в нём.$1#$b#Ну, не сказать, что она именно нашла его для меня, но хотя бы знала, где оно!$0",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Питомцы иногда прямо чуют, где лежат пропавшие вещи!$0#$b#Вот на прошлой неделе я потеряла своё любимое ведро для дойки. Через пару дней нахожу его, а в нём спит моя кошка Маффин.$1#$b#Ну, не то чтобы она его для меня нашла, но хоть знала, где оно лежит!$0",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Do I miss my \"normal\" life on days like this?$2#$b#No, not really.  Except for Jeremy Clarkson...$1#$b#...My pet Schnauzer.  He had an uncanny ability to fetch the thing I wanted before I even knew I wanted it.$0",
-      "translation": "Скучаю ли я по своей \"нормальной\" жизни в такие дни?$2#$b#Нет, не особо. За исключением моего питомца Шнауцера$1#$b#У него было необычное умение приносить то, что я хотел, ещё до того, как я сам понял, что хочу это.$0",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Скучаю ли я в такие дни по «нормальной» жизни?$2#$b#Нет, не особо. Разве что по Джереми Кларксону...$1#$b#...Это мой шнауцер. Он каким-то чудом приносил мне то, что нужно, раньше, чем я сам успевал это понять.$0",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "That's not a chicken.",
@@ -52,207 +52,207 @@
     },
     {
       "source": "I wonder if it's lost and can't find its way home...  It seems distressed.",
-      "translation": "Интересно, не потерял ли он путь домой... Похоже, он в беспокойстве.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Может, он заблудился и не может найти дорогу домой... Кажется, ему не по себе.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Maybe a Junimo Portal would help it find its way home.",
-      "translation": "Может быть, Портал Джунимов поможет ему найти путь домой.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Может, портал Джунимо поможет ему найти дорогу домой.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "That wasn't a chicken...  was it?$2#$b#Your grandfather had some little houses like that on his farm.  He said they were for his 'helpers'.  But as he declined, he was prone to say, well, a lot of stuff....$2#$b#I suppose I caught a glimpse of them from time to time, but, well...  I think I'm more comfortable not seeing them.$3#$b#You say they're good creatures?  Well...  Okay.  *Something* was sure keeping that farm in trim when your Grandad was declining.$2#$b#I suppose everybody needs a little magic in their lives from time to time.$0",
-      "translation": "Это была не курица... да?$2#$b#У твоего дедушки были такие маленькие домики на его ферме. Он говорил, что они были для его 'помощников'.  Но по мере того, как он старел, он часто говорил... ну, много всякого...$2#$b#Я, наверное, время от времени их видела, но... Думаю, мне комфортнее их не видеть.$3#$b#Ты говоришь, что они хорошие существа? Ну... ладно.  *Что-то* точно помогало поддерживать порядок на ферме, когда твой дедушка старел.$2#$b#Похоже, всем иногда нужно немного магии в жизни.$0",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Это ведь была не курица... да?$2#$b#У твоего дедушки на ферме стояли такие же домики. Он говорил, что они для его «помощников». Но под конец, когда он совсем сдал, он много чего говорил, знаешь ли...$2#$b#Я, наверное, и сама их иногда краем глаза видела, но... Мне как-то спокойнее их не замечать.$3#$b#Говоришь, они добрые? Ну... ладно. *Что-то* ведь держало ферму в порядке, когда твой дедушка совсем ослаб.$2#$b#Видно, каждому иногда нужно немножко волшебства в жизни.$0",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Thank you for helping our friend get home...",
-      "translation": "Спасибо, что помог нашему другу вернуться домой...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Спасибо за помощь — наш друг теперь дома...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I can help you, like I helped your Grandfather...",
-      "translation": "Я могу помочь тебе, как помогал твоему дедушке...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Я могу помогать тебе, как помогал твоему дедушке...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I like animals and the wonderful things you can make with their help...",
-      "translation": "Мне нравятся животные и удивительные вещи, которые можно сделать с их помощью...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Я люблю животных и всё то чудесное, что можно сделать с их помощью...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Hello @!  Are you missing any chickens?  I think one might have run off!",
-      "translation": "Привет, @! Не потерялась ли у тебя какая-нибудь курица? Мне кажется, одна могла убежать!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Привет, @! У тебя куры все на месте? По-моему, одна сбежала!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I saw it across the river to the south of my farm!  I went over to try and round it up, but it ran away from me!$2#$b#Maybe it would come to you if you went down there and called it!",
-      "translation": "Я увидела её на другом берегу реки к югу от моей фермы! Я подошла, чтобы попытаться поймать её, но она убежала от меня!$2#$b#Может быть, она придёт к тебе, если ты спустишься туда и позовёшь её!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Я видела её за рекой, к югу от моего ранчо! Пошла было её поймать, а она от меня удрала!$2#$b#Может, к тебе она подойдёт, если ты туда сходишь и позовёшь её!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Oof! I need to be getting back! Anyway, I hope you can wrangle it back home!  Bye now!  Don't be a stranger!",
-      "translation": "Ох! Мне нужно возвращаться! В любом случае, надеюсь, ты сможешь вернуть её домой! Пока! Не пропадай!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Ой! Мне пора обратно! В общем, надеюсь, ты загонишь её домой! Ну, пока! Заглядывай почаще!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Chicken Round-Up",
-      "translation": "Погоня за курицей",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Беглая курица",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Marnie thinks one of your chickens has escaped and is in the forest south of her farm; you should investigate.",
-      "translation": "Марни думает, что одна из твоих куриц сбежала и находится в лесу к югу от её фермы; тебе стоит расследовать.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Марни думает, что одна курица сбежала с фермы и бродит в лесу к югу от её ранчо. Надо бы проверить.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Enter the Cindersap Forest during the day.",
-      "translation": "Зайди в Пепельносмольный лес днём.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Прийти днём в лес Синдерсап.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Help the Junimo Go Home",
-      "translation": "Помоги Джуниму вернуться домой",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Проводить Джунимо домой",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Help the Junimo in the Cindersap Forest get home.",
-      "translation": "Помоги Джуниму в Пепельносмольном лесу вернуться домой.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Помочь Джунимо из леса Синдерсап вернуться домой.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Enter the Cindersap Forest during the day with a Junimo Portal in your inventory.",
-      "translation": "Зайди в Пепельносмольный лес днём, имея в инвентаре Портал Джунимов.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Прийти днём в лес Синдерсап с порталом Джунимо в рюкзаке.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "We love giant crops!  Please keep growing them!",
-      "translation": "Мы обожаем гигантские урожаи! Пожалуйста, продолжай их выращивать!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Мы обожаем гигантские культуры! Пожалуйста, выращивай их и дальше!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "One of us will come and help with your kegs, casks and preserves jars if you connect them to a portal!",
-      "translation": "Один из нас придёт и поможет с твоими бочками, бочонками и кадками для консервирования, если ты подключишь их к порталу!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "   Один из нас придёт и поможет с бочонками,^бочками и кадками, если подключишь их к порталу!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Did you ever see the giant crops your Granddad used to grow?  Crazy big pumpkins.#$b#Abby campaigned for me to buy one every year.  I think she wanted me to buy one so she could carve out a house for herself.$1",
-      "translation": "Ты когда-нибудь видел гигантские урожаи, которые твой дедушка выращивал? Безумно большие тыквы.#$b#Эбби каждый год упрашивала меня купить одну. Думаю, она хотела, чтобы я купила её, чтобы вырезать себе домик.$1",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Тебе доводилось видеть гигантские культуры, которые выращивал твой дедушка? Тыквы были просто невероятных размеров.#$b#Эбби каждый год уговаривала меня купить одну. Думаю, ей хотелось вырезать себе из неё домик.$1",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Has Abby been needling you about growing giant pumpkins?$4#$b#Don't do it, really, there's no money in it.  Quantity is good, sure, but the quality isn't.$2#$b#Your grandpa grew them in his declining years in particular.  He said 'my helpers like them'.  Not sure what he meant by that, but he really enjoyed them that made it worth it to him!$1",
-      "translation": "Эбби всё время подкалывает тебя насчёт выращивания гигантских тыкв?$4#$b#Не стоит, правда, в этом нет смысла. Количество — да, это хорошо, но вот качество — нет.$2#$b#Твой дедушка особенно выращивал их в свои последние годы. Он говорил: 'Моим помощникам они нравятся'. Не знаю, что он имел в виду, но ему действительно нравилось их выращивать, и это стоило того!$1",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Что, Эбби уже пристаёт к тебе с гигантскими тыквами?$4#$b#Не связывайся, честно, денег на них не заработаешь. Много — это да, а вот качество не то.$2#$b#Твой дедушка выращивал их особенно часто на склоне лет. Говорил: «Моим помощникам они нравятся». Не знаю, что он имел в виду, но они его очень радовали, а для него это было дороже денег!$1",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Your grandad used to grow these gigantic pumpkins.  I totally wanted to carve one of those things.$1#$b#But my mom wouldn't buy one and your grandad invented this cock&bull story about magical creatures.$5#$b#Didn't he know I was too old for stories like that?  Meh.  I guess I should cut him slack for being old and senile.$2#$b#So...  Do you want to hear about any more of my first-world problems?$2",
-      "translation": "Твой дедушка раньше выращивал эти гигантские тыквы. Я реально хотела вырезать одну из них.$1#$b#Но моя мама не хотела её покупать, и твой дедушка выдумал эту чепуху про магических существ.$5#$b#Неужели он не знал, что я уже слишком взрослая для таких историй? Ммм. Думаю, можно простить его, ведь он был стар и немощен.$2#$b#Так... Хочешь послушать ещё о моих проблемах из мира богатых?$2",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Твой дедушка выращивал такие гигантские тыквы. Мне жутко хотелось что-нибудь из такой вырезать.$1#$b#Но мама так ни одной и не купила, а твой дедушка сочинил какую-то байку про волшебных существ.$5#$b#Он что, не понимал, что я уже слишком взрослая для таких сказок? Пф-ф. Ладно, наверное, не стоит строго его судить — старенький был, уже чудил.$2#$b#Ну... Рассказать тебе ещё про какую-нибудь мою вселенскую трагедию?$2",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Enables the fishing Junimo - Enables the Junimo for handling fishing things with or without having done the quest.",
-      "translation": "Включает рыболовного Джунимо — включает Джунимо для работы с рыболовными предметами, независимо от того, был ли выполнен квест.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Включает Джунимо-рыбака — Джунимо будет заниматься всем, что связано с рыбалкой, независимо от того, выполнено задание или нет.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "{{arg0}} of 6 teleported",
-      "translation": "{{arg0}} из 6 телепортировался.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Телепортировано: {{arg0}} из 6",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "You've made a new Junimo friend that will help with traps and fishing-related machines",
-      "translation": "Ты завёл нового друга-Джунимо, который поможет с ловушками и рыболовными машинами.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "У вас появился новый друг-Джунимо: он будет помогать с ловушками и рыболовными машинами.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "@!  I'm so glad you came!",
-      "translation": "@!  Как здорово, что ты пришёл!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "@! Как я рад, что ты ${пришёл^пришла}$!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Please come to the mines with me.  There's something I have to show you!",
-      "translation": "Пожалуйста, сходи со мной в шахту. Там есть кое-что, что я хочу тебе показать!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Пожалуйста, пойдём со мной в шахты. Мне нужно кое-что тебе показать!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I had been having these recurring dreams...  In it, there was somebody like me, but wasn't me...  You know how dreams are.",
-      "translation": "Мне снились повторяющиеся сны... В них был кто-то вроде меня, но не я... Ты ведь знаешь, как это бывает в снах.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Мне всё снился один и тот же сон... В нём был кто-то вроде меня, но не я... Ну, ты знаешь, как это бывает во снах.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Anyway, this other me was at a pool, deep in a cave.  It was filled with litter, but the whole community was pitching in to clean it up.",
-      "translation": "Как бы то ни было, этот другой я был у бассейна, глубоко в пещере. Он был завален мусором, но все жители помогали убирать его.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Так вот, этот другой я стоял у озерца глубоко в пещере. Оно было всё в мусоре, но жители сообща взялись его расчищать.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "They cleaned it, but there were no fish in it anymore, which made the other me sad.",
-      "translation": "Они убрали мусор, но рыбы в нем уже не было, и это огорчило другого меня.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Озерцо они очистили, но рыбы в нём больше не было, и другой я загрустил.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "But then a fish tank appeared!  And then fish started appearing in the fish tank, and the other me started netting them out and releasing them into the pond!",
-      "translation": "Но затем появился аквариум! И в нем начала появляться рыба, и этот другой я стал вылавливать её и выпускать в пруд!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "И тут появился аквариум! А потом в аквариуме стали появляться рыбы, и другой я начал вылавливать их сачком и выпускать в озерцо!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "As to what happened next, well, you'd best see for yourself.  Please take the elevator down to 60.",
-      "translation": "Что произошло потом, ну, лучше увидеть самому. Пожалуйста, воспользуйся лифтом и спустись на 60-й этаж.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "А что было дальше... Лучше тебе увидеть это своими глазами. Спустись, пожалуйста, на лифте на 60-й уровень.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "It was just a dream, I thought, but the next night I dreamt the same thing, so I just had to come down here.",
-      "translation": "Я подумал, что это был просто сон, но следующей ночью мне приснилось то же самое, и я просто должен был спуститься сюда.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Я подумал, что это просто сон, но следующей ночью мне приснилось то же самое, и я не мог сюда не спуститься.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Look at this!  The fish tank from my dream!  Where did that come from?",
-      "translation": "Посмотри на это! Аквариум из моего сна! Откуда он здесь взялся?",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Посмотри! Аквариум из моего сна! Откуда он здесь взялся?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Well, the tank was empty, and I decided I'd try putting a fish in there, so I caught a ghostfish and put it in there.",
-      "translation": "Ну, аквариум был пустой, и я решил попробовать положить туда рыбу, так что я поймал пятнистый криворот и поместил его в аквариум.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Аквариум был пустой, и я решил попробовать запустить туда рыбу. Поймал пятнистого криворота и пустил его туда.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "AND IT DISAPPEARED!",
-      "translation": "И ОНА ИСЧЕЗЛА!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "И ОН ИСЧЕЗ!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Poof!",
@@ -262,159 +262,159 @@
     },
     {
       "source": "Gone!",
-      "translation": "Исчезла!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Пропал!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "So I put in another, and it disappeared too!",
-      "translation": "Так я положил другую, и она тоже исчезла!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Тогда я запустил ещё одного, и он тоже исчез!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Is it going to the world in my dream?  I don't know, but after about half a dozen fish went in there they stopped disappearing.",
-      "translation": "Попадают ли они в мир из моего сна? Не знаю, но после того как в аквариум попало около полудюжины рыб, они перестали исчезать.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Может, они попадают в мир из моего сна? Не знаю... Но когда туда ушло с полдюжины рыб, они перестали исчезать.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "...But the tank is still here...",
-      "translation": "...Но аквариум всё ещё здесь...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "...А аквариум всё ещё здесь...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I see some smaller fish darting around in the pool, but I haven't been able to land any of them.",
-      "translation": "Я вижу несколько маленьких рыбок, которые быстро плавают в бассейне, но мне ещё не удалось поймать ни одну из них.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "В озерце снуют рыбки поменьше, но мне так и не удалось вытащить ни одной.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "You're the only one that can help since you've got the skill, the equipment and can handle yourself this deep in the mine.",
-      "translation": "Ты единственный, кто может помочь, ведь у тебя есть навыки, снаряжение и ты способен работать так глубоко в шахте.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Помочь можешь только ты: у тебя есть умение, снасти, и ты не пропадёшь так глубоко в шахте.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Could you try and catch some of those little fish and put them in the tank and see what happens?",
-      "translation": "Можешь попробовать поймать несколько из этих маленьких рыбок, поместить их в аквариум и посмотреть, что будет?",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Может, попробуешь поймать этих рыбок, запустить их в аквариум и посмотреть, что будет?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I'm afraid I've got to leave you to it.  I know it could take a while to catch them and I...",
-      "translation": "Боюсь, мне нужно оставить тебя с этим. Знаю, что поймать их может занять время, а я...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Боюсь, дальше тебе придётся без меня. Я знаю, их ловля может занять немало времени, а я...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Well, I've got a lot to think about.",
-      "translation": "Ну, мне предстоит многое обдумать.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "В общем... мне есть о чём подумать.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Find Linus At His Tent",
-      "translation": "Найди Линуса у его палатки.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Найти Линуса у палатки",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Linus said he had something he needed your help with.",
-      "translation": "Линус сказал, что ему нужна твоя помощь с чем-то.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Линус сказал, что ему кое с чем нужна ваша помощь.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Go to Linus' tent before 10pm",
-      "translation": "Пойди к палатке Линуса до 10 вечера.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Прийти к палатке Линуса до 22:00",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Meet Linus At Level 60",
-      "translation": "Встреча на 60 уровне",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "К Линусу на 60-й уровень",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Linus had something he wanted to show you at level 60 of the mines.",
-      "translation": "Линус хотел показать тебе что-то на 60 уровне шахты.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Линус хотел кое-что показать вам на 60-м уровне шахт.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Follow Linus to level 60",
-      "translation": "Следуй за Линусом на 60 уровень",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Спуститься вслед за Линусом на 60-й уровень",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Catch Six Ice Pips",
-      "translation": "Поймай шесть Ледопипов",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Поймать шесть ледопипов",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Catch six ice pips and put them in the mysterious fish tank.",
-      "translation": "Поймай шесть Ледопипов и помести их в таинственный аквариум.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Поймайте шесть ледопипов и запустите их в загадочный аквариум.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "@,^Please come visit me at my tent.  I've found something and I need your help to sort it out.^   -Linus",
-      "translation": "@,^Пожалуйста, зайди ко мне в палатку. Я кое-что нашёл и мне нужна твоя помощь, чтобы с этим разобраться.^   -Линус",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "@,^Пожалуйста, приходи ко мне к палатке. Я кое-что нашёл, и мне нужна твоя помощь, чтобы с этим разобраться.^ -Линус",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Meet Linus at his tent",
-      "translation": "Встреться с Линусом в его палатке.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Встреча с Линусом у палатки",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I'm still having those dreams.  The other me...  who seems less and less like me each night, keeps checking that fish tank in his world.  He's disappointed and puzzled.#$b#I'm pretty puzzled too.  But I'm glad you're working on it.",
-      "translation": "Я всё ещё вижу эти сны. Другой я... который с каждым разом всё меньше похож на меня, продолжает проверять тот аквариум в своём мире. Он разочарован и озадачен.#$b#Я тоже в растерянности. Но я рад, что ты этим занимаешься.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Мне всё ещё снятся те сны. Другой я... с каждой ночью всё меньше похожий на меня... всё проверяет тот аквариум в своём мире. Он расстроен и озадачен.#$b#Я и сам порядком озадачен. Но я рад, что ты этим занимаешься.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Did you finish collecting those fish?  I'm betting you have.  I had one last dream, where the fish were released and the tank disappeared.#$b#You know, one of the reasons I adopted my, uh...  lifestyle is that I was, well, not so stable in the head.#$b#And sometimes angry.  That was the part that made me take what most would regard as a drastic lifestyle change.#$b#But I've never felt saner.  At least up until these dreams started happening.#$b#But in these visions there is nothing like anger, so, well, that's good.#$b#But I still hope they go away.",
-      "translation": "Ты закончил ловить этих рыб? Думаю, ты уже сделал это. Мне приснился последний сон, в котором рыбы были выпущены, а аквариум исчез.#$b#Знаешь, одна из причин, по которой я выбрал свой... образ жизни, это то, что я был, ну, не совсем в порядке с головой.#$b#И иногда злился. Это была та часть, которая заставила меня сделать то, что большинство сочло бы резкой переменой в жизни.#$b#Но я никогда не чувствовал себя более здоровым. По крайней мере, до тех пор, пока не начались эти сны.#$b#Но в этих видениях нет места злости, так что это хорошо.#$b#Но я всё равно надеюсь, что они уйдут.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Ну что, все рыбы собраны? Готов поспорить, что да. Мне приснился последний сон: рыб выпустили, а аквариум исчез.#$b#Знаешь, одна из причин, почему я выбрал свой, э-э... образ жизни, — у меня было, скажем так, не всё в порядке с головой.#$b#А порой я злился. Именно из-за этого я и решился на то, что многие назвали бы слишком резкой переменой в жизни.#$b#Но никогда ещё у меня не было так ясно в голове. По крайней мере, пока не начались эти сны.#$b#Но в этих видениях нет и тени злости, так что... это хорошо.#$b#И всё же я надеюсь, что они прекратятся.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Hey I just read a paper written by one of my old college buddies on habitat restoration of an underground pool populated with Ghostfish and Ice Pips!$1#$b#I'm told we have such a cavern deep in the mines.  Perhaps you could take me to it one day.#$b#Funny, the paper didn't specify where he got the fish to repopulate from...$3",
-      "translation": "Эй, я только что прочитал статью, написанную одним из моих старых друзей по колледжу о восстановлении экосистемы подземного озера, населенного Пятнистыми криворотами и Ледопипами!$1#$b#Говорят, что у нас есть такая пещера глубоко в шахтах. Может быть, ты сможешь показать мне её когда-нибудь.#$b#Странно, в статье не указано, откуда он взял рыбу для повторного заселения...$3",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Слушай, я только что прочитал статью моего старого приятеля по университету о восстановлении среды обитания в подземном водоёме, населённом пятнистыми криворотами и ледопипами!$1#$b#Мне сказали, что такая пещера есть и у нас, глубоко в шахтах. Может, как-нибудь отведёшь меня туда?#$b#Любопытно, что в статье не уточняется, откуда он взял особей для восстановления популяции...$3",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Thx!  Bai!!!",
-      "translation": "Спасибо! Пока!!!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Пасиб! Пака!!!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "The giant trees were cut down to make ships and buildings and other wonderful things...",
-      "translation": "Гигантские деревья были вырублены для строительства кораблей, зданий и других замечательных вещей...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Огромные деревья рубили, чтобы строить корабли,^     дома и много других чудесных вещей...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "...but they cut like there would always be more, until they cut down the last one.",
-      "translation": "...но они рубили, как будто их всегда будет хватать, пока не вырубили последнее.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "  ...но рубили так, будто деревьев всегда^будет вдоволь, пока не срубили последнее.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "You will be wiser.  We will help.",
-      "translation": "Ты станешь мудрее. Мы поможем.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Ты будешь мудрее. Мы поможем.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Welcome!  You're just in time!",
@@ -424,177 +424,177 @@
     },
     {
       "source": "I hiked the back-woods trail today.",
-      "translation": "Я сегодня прогулялся по тропе в лесу.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Сегодня я ходил по дальней лесной тропе.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "It can be a bit treacherous at my age...",
-      "translation": "Это может быть немного опасно в моем возрасте...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "В мои годы там бывает опасновато...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "But the view of the desert is breathtaking.",
-      "translation": "Но вид на пустыню захватывает дух.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Зато вид на пустыню — дух захватывает.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I picked a few wild mushrooms and herbs along the way.",
-      "translation": "По пути я собрал несколько лесных грибов и трав.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "По пути набрал немного лесных грибов и трав.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Dinner is served!",
-      "translation": "Ужин подан!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Ужин готов!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "What do you think?",
-      "translation": "Как тебе?",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Ну как?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I'm glad you like it.",
-      "translation": "Я рад, что тебе понравилось.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Рад, что тебе нравится.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "You know, when people see you talking to the trees, well...  They tend to think you're crazy.$2",
-      "translation": "Знаешь, когда люди видят, как ты говоришь с деревьями, ну... они склонны думать, что ты сошел с ума.$2",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Знаешь, когда люди видят, как ты разговариваешь с деревьями, ну... Обычно они решают, что у тебя не все дома.$2",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "But when you hear the trees talking *to* *you*, then... well...#$b#Then maybe they're right.$2",
-      "translation": "Но когда ты слышишь, как деревья говорят *с тобой*, тогда... ну...#$b#Тогда, возможно, они правы.$2",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Но когда ты слышишь, как деревья говорят *с тобой*, тогда... ну...#$b#Тогда, может, они и правы.$2",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Last night I dreamt I saw what these trees looked like before they were cut...",
-      "translation": "Прошлой ночью мне приснилось, как эти деревья выглядели до того, как их срубили...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Прошлой ночью мне приснилось, какими были эти деревья, пока их не срубили...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Then, the vision pivoted to your farm; your farm when those big stumps and logs were standing trees...",
-      "translation": "Затем видение переключилось на твою ферму; твою ферму, когда эти большие пни и бревна были стоящими деревьями...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "А потом видение перенеслось на твою ферму... В те времена, когда на месте больших пней и брёвен ещё стояли деревья...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I found these seeds in my tent as I was stepping out this morning.#$b#I guess I tracked them in last night.  They're usually not so easy to find.  Here.  I think they're meant for you.",
-      "translation": "Я нашел эти семена в своей палатке, когда выходил утром.#$b#Наверное, я пронес их с собой прошлой ночью. Обычно их не так легко найти. Вот. Думаю, они для тебя.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Утром, выходя из палатки, я нашёл в ней вот эти семена.#$b#Наверное, ночью принёс их на подошвах. Обычно их не так-то просто найти. Вот. Думаю, они предназначены тебе.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I'm glad you're the sort of friend that doesn't mind listening to the ravings of a crazy old man.",
-      "translation": "Я рад, что ты тот друг, который не боится слушать бредни старого безумца.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Я рад, что ты из тех друзей, кто не прочь послушать бредни сумасшедшего старика.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Well...  It's getting late.  You should get back to your farm and I should crawl into my tent.#$b#I plan on breaking camp in the morning and making the hike up to the mountain.",
-      "translation": "Ну... уже поздно. Тебе стоит возвращаться на свою ферму, а мне пора залезать в палатку.#$b#Я планирую собрать лагерь с утра и отправиться в поход к горе.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Ну... Уже поздно. Тебе пора возвращаться на ферму, а мне — забираться в палатку.#$b#Утром я собираюсь свернуть лагерь и двинуться в горы.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Do the trees talk to you too?",
-      "translation": "Деревья тоже с тобой разговаривают?",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "С тобой деревья тоже разговаривают?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Hm.  Perhaps it's best not to answer that one...",
-      "translation": "Хм. Возможно, лучше не отвечать на этот вопрос...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Хм. Пожалуй, на этот вопрос лучше не отвечать...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Linus gave you some tree seeds...  Do the Junimos talk to him too?",
-      "translation": "Линус дал тебе семена деревьев... Джунимо тоже с ним разговаривают?",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Линус подарил вам семена деревьев... Неужели Джунимо говорят и с ним?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Grow a Mystic Tree and 2 Mahogony Trees to adulthood on your farm.",
-      "translation": "Вырастите мистическое дерево и 2 красных дерева до взрослого состояния на своей ферме.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Вырастить на ферме взрослое мистическое дерево и 2 взрослых красных дерева.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Meet Linus In The Secret Woods",
-      "translation": "Ужин в Тайном лесу",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "К Линусу в Тайный лес",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Have dinner with Linus in the Secret Woods",
-      "translation": "Поужинай с Линусом в Тайном Лесу",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Поужинайте с Линусом в Тайном лесу",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Enter the secret woods on a sunny day between 6 and 11pm.",
-      "translation": "Войдите в Тайный Лес в солнечный день между 18:00 и 23:00.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Прийти в Тайный лес в ясный день между 18:00 и 23:00.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Meet at Linus' camp in the woods",
-      "translation": "Встреться с Линусом у его лагеря в лесу",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Встреча в лесном лагере Линуса",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Give the strange orb to the host player - only the host can advance this quest.  (Put it in a chest for them)",
-      "translation": "Отдай Странный слабо светящийся шар главному игроку — только главный игрок может продолжить этот квест. (Положи его в сундук для него)",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Передайте странную сферу хозяину игры — продвинуть это задание может только он. (Можно оставить её для него в сундуке.)",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "a strange faintly glowing orb",
-      "translation": "Странный слабо светящийся шар",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Странная, тускло светящаяся сфера",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "It looks vaguely magical. It's quite hard and smooth.",
-      "translation": "Он выглядит слегка магическим. Очень твёрдый и гладкий.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Кажется, в ней есть что-то волшебное. Она очень твёрдая и гладкая.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "My dear boy...^My beloved grand-daughter...#$b#I am sorry to come to you like this, but I had to thank you for rescuing my dear Junimo friend.#$b#He protected me at a time when my darkest enemy was my own failing mind.#$b#In better days, he helped me with my smelters and other mine-related machines.  He will help you too; he really enjoys watching the glow of the fires!#$b#I rest much easier now knowing that my friend is safe.  I am so proud of you...",
-      "translation": "Мой дорогой мальчик...^Моя любимая внучка...#$b#Прости, что обращаюсь к тебе так, но я должен поблагодарить тебя за спасение моего дорогого друга Джунимо.#$b#Он защитил меня в тот момент, когда моим самым страшным врагом было моё собственное слабеющее сознание.#$b#В лучшие дни он помогал мне с плавильными печами и другими шахтерскими машинами. Он поможет и тебе; ему действительно нравится наблюдать за светом огня!#$b#Теперь я сплю гораздо спокойнее, зная, что мой друг в безопасности. Я так горжусь тобой...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Дорогой мой мальчик...^Любимая моя внучка...#$b#Прости, что являюсь к тебе вот так, но я должен был поблагодарить тебя за спасение моего дорогого друга-Джунимо.#$b#Он оберегал меня в те дни, когда моим злейшим врагом был мой собственный угасающий рассудок.#$b#В лучшие времена он помогал мне управляться с плавильными печами и прочими машинами для шахтёрской работы. Он поможет и тебе — ему очень нравится смотреть, как пылает огонь!#$b#Теперь, зная, что мой друг в безопасности, я покоюсь с лёгким сердцем. Я так тобой горжусь...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "What have you brought for me this time?",
-      "translation": "Что ты принес мне на этот раз?",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "И что же у тебя для меня на этот раз?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Hm..  Yes...#$b#Junimos are harmless, but they are not defenseless.  When this one was overwhelmed by the slime, it bound itself into a protective stasis and went into a sort of torpor.#$b#If we return this to the Junimo's world, they will be able to care for this one.",
-      "translation": "Хм.. Да...#$b#Джунимо безобидны, но они не беззащитны. Когда его одолела слизь, он погрузился в защитный стазис и впал в оцепенение.#$b#Если мы вернем его в мир Джунимо, они смогут позаботиться о нем.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Хм... Да...#$b#Джунимо безобидны, но отнюдь не беззащитны. Когда этого малыша одолел слизень, он заключил себя в защитный стазис и погрузился в некое оцепенение.#$b#Если вернуть его в мир Джунимо, сородичи сумеют о нём позаботиться.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I shall, using my immense powers, transport this one back to the Junimo realm!",
-      "translation": "Используя свою огромную силу, я перенесу его обратно в мир Джунимо!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Призвав всё своё безграничное могущество, я перенесу его обратно в царство Джунимо!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "There.  Done.",
@@ -604,51 +604,51 @@
     },
     {
       "source": "Yes.  Done.  It's safely back to the Junimo realm and you should get about your business.",
-      "translation": "Да. Готово.\nОн в безопасности, вернулся в мир Джунимо, а тебе стоит продолжить свои дела.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Да. Готово. Он благополучно вернулся в царство Джунимо, а тебе пора заняться своими делами.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "That's it...#$b#Really...#$b#I think.",
-      "translation": "Вот и всё...#$b#Правда...#$b#Кажется, да.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Вот и всё...#$b#Точно...#$b#Кажется.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "The Strange Orb",
-      "translation": "Странный шар",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Странная сфера",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Investigate the strange glowing thing you found inside a big slime.",
-      "translation": "Исследуй Странный слабо светящийся шар, который ты нашел внутри большого слизня.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Выясните, что за странную светящуюся штуку вы нашли внутри большого слизня.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Bring the faintly glowing orb to the wizard's tower.",
-      "translation": "Принеси Странный слабо светящийся шар к башне волшебника.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Отнесите тускло светящуюся сферу в башню Волшебника.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Ah... Come in.",
-      "translation": "Ах... Заходи.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "А... Входи.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Give the strange little structure to the host player - only the host can advance this quest.  (Put it in a chest for them.)",
-      "translation": "Передай Странное маленькое строение хосту — только хост может продвинуться в этом квесте. (Положи его в сундук для него.)",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Отдайте странную маленькую постройку хозяину игры — только он может продолжить это задание. (Положите её для него в сундук.)",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "A portal through which Junimos who want to help out on the farm can appear.  Place pathways next to these when placing them outdoors so the Junimos will know where to go.",
-      "translation": "Портал, через который Джунимо, желающие помочь на ферме, могут появиться. Разместите дорожки рядом с ними на улице, чтобы Джунимо знали, куда идти.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Портал, через который приходят Джунимо, готовые помочь на ферме. Если ставите его под открытым небом, проложите рядом дорожки, чтобы Джунимо знали, куда идти.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimo Portal",
@@ -658,189 +658,189 @@
     },
     {
       "source": "a strange little structure",
-      "translation": "Странное маленькое строение",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Странная маленькая постройка",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "At first it looked like a woody weed, but a closer look makes it like a little structure, and it smells sorta like the Wizard's forest-magic potion.",
-      "translation": "Сначала это выглядело как древесный сорняк, но приглядевшись поближе, можно было увидеть, что это маленькое строение, и оно пахнет чем-то вроде лесного зелья волшебника.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Сначала это походило на одеревеневший сорняк, но если присмотреться, это скорее крошечная постройка. И пахнет она почти как лесное зелье Волшебника.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "You have something to show me?  Well, bring it to me!",
-      "translation": "Ты хочешь показать мне что-то? Ну, не тяни, покажи!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Хочешь мне что-то показать? Что ж, неси это сюда!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Ah I see why you thought I should see this...#$b#I believe I recognize the magical traces, but let me consult my vast reference library to be certain...",
-      "translation": "А, понимаю, почему ты думал, что мне стоит это увидеть...#$b#Я думаю, что узнаю магические следы, но позволь мне проконсультироваться с моей обширной библиотекой, чтобы быть уверенным...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "А, теперь ясно, почему мне непременно следовало это увидеть...#$b#Кажется, я узнаю эти магические следы, но позволь свериться с моей обширной библиотекой, дабы знать наверняка...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Come along then!",
-      "translation": "Ну, пошли же!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Тогда следуй за мной!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Yes.  I was right...#$b#As always.",
-      "translation": "Да.  Я был прав...#$b#Как всегда.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Да. Я был прав...#$b#Как всегда.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "This is a sort of a crude portal, made by your Grandfather to allow Junimos to easily travel between their world and ours.#$b#It's an easy thing to construct, even the greenest apprentice could do it.  Here, let me teach it to you.",
-      "translation": "Это своего рода примитивный портал, созданный твоим дедом, чтобы Джунимо могли легко перемещаться между их миром и нашим.#$b#Построить его легко, даже самый неопытный ученик справится. Вот, позволь мне научить тебя.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Это нечто вроде простенького портала. Его сделал твой дедушка, чтобы Джунимо могли без труда странствовать между своим миром и нашим.#$b#Соорудить такой несложно — справится даже самый неопытный ученик. Вот, позволь, я научу тебя.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I learned how to craft a 'Junimo Portal'",
-      "translation": "Ты научился создавать 'Портал Джунимо'",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Теперь я умею мастерить портал Джунимо.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Enticing a Junimo to *use* it, well, that's up to the Junimo...",
-      "translation": "Привлечь Джунимо, чтобы он *использовал* его, ну, это уже зависит от самого Джунимо...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "А вот захочет ли Джунимо им *воспользоваться*... это уж решать самому Джунимо...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Usage: After completing quests to get junimo helpers, you can place Junimo Portals either in buildings or outside.  If outside, place walkways between the hut and any chests or machines you want the Junimo to automate.  If in a building, you can place walkways or just leave a clear path.",
-      "translation": "Использование: После выполнения заданий для получения помощников Джунимо, вы можете установить порталы Джунимо как в зданиях, так и на улице. Если на улице, прокладывайте дорожки между хижиной и любыми сундуками или машинами, которые вы хотите, чтобы Джунимо автоматизировал. Если в здании, можно проложить дорожки или оставить свободный путь.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Как пользоваться: выполнив задания и получив помощников-Джунимо, вы сможете ставить порталы Джунимо в зданиях или под открытым небом. Под открытым небом проложите дорожки от домика до сундуков и механизмов, с которыми должны работать Джунимо. В здании можно проложить дорожки или просто оставить свободный проход.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "That was some storm!  I wonder if the rain washed the mud off of any of Grandpa's old stuff!",
-      "translation": "Это была настоящая буря! Интересно, смыл ли дождь грязь с каких-нибудь старых вещей дедушки!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Ну и гроза была! Интересно, не смыл ли дождь грязь с каких-нибудь старых дедушкиных вещей?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "The Strange Little Structure",
-      "translation": "Странное маленькое строение",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Странная постройка",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "You found the remnants of what looks like a little building.  It smells like it has some Forest Magic in it.",
-      "translation": "Ты нашел остатки того, что похоже на маленькое строение. Похоже, оно пропитано лесной магией.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Вы нашли остатки чего-то похожего на крошечное строение. Пахнет так, будто в нём есть немного лесной магии.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Bring the remnants of the strange little structure to the wizard's tower.",
-      "translation": "Принеси остатки странного маленького строения в башню волшебника.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Отнесите остатки странной маленькой постройки в башню Волшебника.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Sometimes Lewis goes off into the deep woods...  Usually when his spirits are low.#$b#I wish he wouldn't do that; it can be dangerous there.  But when he's in that mood, well...#$b#It seems like whatever I say I just make it worse.$s",
-      "translation": "Иногда Льюис уходит вглубь леса... Обычно, когда он не в духе. #$b#Жаль, что он это делает, ведь там может быть опасно. Но когда он в таком настроении, что ж...#$b#Кажется, что бы я ни сказала, я только усугубляю ситуацию.$s",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Льюис иногда уходит в лесную глушь... Обычно когда у него тяжело на душе.#$b#Лучше бы он этого не делал: там бывает опасно. Но когда на него такое находит, ну...#$b#Что бы я ни сказала, кажется, от этого только хуже.$s",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Lewis sure has doubled-down on gardening lately!  It's been good for his mood, that's for sure.  Maybe Shane could try it...",
-      "translation": "Льюис в последнее время серьезно увлекся садоводством! Это точно пошло ему на пользу. Может, Шейну тоже стоит попробовать...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Льюис в последнее время прямо с головой ушёл в садоводство! И настроение у него от этого заметно лучше, это точно. Может, и Шейну попробовать...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I've seen Lewis go into the deep woods from time to time...  I wonder what he's up to.#$b#Do you suppose he performs some kinda magic ritual??   With pentagrams and blood sacrifices??!#$b#Lewis is nice...  Maybe a little *too* nice.",
-      "translation": "Я видела, как Льюис время от времени уходил глубоко в лес... Интересно, что он там делает#$b#Ты думаешь, он проводит какой-то магический ритуал??  С пентаграммами и жертвоприношениями??!#$b#Льюис хороший...  Может, даже *чересчур* хороший.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Я иногда вижу, как Льюис уходит в самую чащу леса... Интересно, что он там делает.#$b#Как думаешь, может, он проводит какой-нибудь магический ритуал?? С пентаграммами и кровавыми жертвоприношениями??!#$b#Льюис добрый... Может, даже *слишком* добрый.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "When Lewis gets the blues, he likes to take walks in the deep woods.#$b#It can be a little bit dangerous, but Lewis can handle himself just fine.#$b#Of course, it'd be better for business if he'd drink his troubles away!$h",
-      "translation": "Когда у Льюиса плохое настроение, он любит прогуливаться глубоко в лесу.#$b#Это может быть немного опасно, но Льюис с этим справляется.#$b#Конечно, для бизнеса было бы лучше, если бы он выпивал, чтобы забыться!$h",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Когда Льюис хандрит, он любит гулять по лесной глуши.#$b#Там бывает опасновато, но Льюис и сам за себя постоять может.#$b#Хотя, конечно, для дела было бы лучше, если бы он заливал горе выпивкой!$h",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "A house plant that a Junimo wants me to give to Lewis.",
-      "translation": "Комнатное растение, которое Джунимо просит меня отдать Льюису.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Комнатное растение, которое Джунимо просит передать Льюису.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Mightabeen Rose",
-      "translation": "Роза Майтабин",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Роза несбывшегося",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimos can get water from this to water indoor pots.",
-      "translation": "Джунимо могут использовать эту воду для полива горшков внутри помещений.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Джунимо набирают здесь воду для полива растений в горшках.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Indoor Well",
-      "translation": "Внутренний колодец",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Домашний колодец",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Bring the plant to Lewis",
-      "translation": "Принеси растение Льюису",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Растение для Льюиса",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Bring the Mightabeen Rose to Lewis",
-      "translation": "Принеси Розу Майтабин Льюису",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Отнесите розу несбывшегося Льюису.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Evelyn might want to have a look at this plant before you give it to Lewis, drop by her house for her to check it out.",
-      "translation": "Эвелин, возможно, захочет взглянуть на это растение перед тем, как ты отдашь его Льюису. Загляни к ней домой, чтобы она его проверила.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Эвелин, возможно, захочет взглянуть на это растение, прежде чем вы отдадите его Льюису. Загляните к ней домой, пусть посмотрит.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Please come in!",
-      "translation": "Пожалуйста, заходите!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Проходи, проходи!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Oh now what have you got there?  Bring it over here where the light is better.",
-      "translation": "О, а что это у тебя? Принеси сюда, где свет ярче.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Ох, ну-ка, что это у тебя такое? Неси сюда, здесь посветлее.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I haven't seen one of these plants for a long, long time.#$b#My grandfather kept one in his study.  It was always a happy, beautiful plant.#$b#Whenever he fell into a funk, he'd go tend to it and emerge feeling better.$1#$b#When he passed, my mother tried to take care of it, but it just slowly withered away.  It missed him too I guess!",
-      "translation": "Я не видела таких растений уже очень-очень давно.#$b#Мой дедушка держал одно в своем кабинете. Это всегда было счастливое, красивое растение.#$b#Когда он впадал в уныние, он уходил к растению, ухаживал за ним и всегда чувствовал себя лучше.$1#$b#Когда его не стало, моя мама попыталась заботиться о нем, но оно медленно засохло. Наверное, оно тоже скучало по нему!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Давным-давно я таких растений не видала.#$b#У моего дедушки такое стояло в кабинете. Всегда оно было радостное да красивое.#$b#Бывало, найдёт на него хандра — пойдёт к своему цветку, повозится с ним, а выходит уже повеселевший.$1#$b#Когда дедушки не стало, мама пыталась цветок выходить, но он потихоньку зачах. Видно, тоже по нему скучал!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I researched it as a young woman, and it turns out these plants are rare, somewhat finicky, and notoriously hard to propagate.#$b#Some people say the smell of the flower helps them to remember that what might have been isn't necessarily better than the here and now.$1",
-      "translation": "Я изучала это растение, когда была молодой, и оказалось, что такие растения редки, довольно капризны и известны своей сложностью в размножении.#$b#Некоторые говорят, что запах его цветка помогает им помнить: то, что могло быть, не обязательно лучше, чем то, что есть сейчас.$1",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "В молодости я про него кое-что разузнала: оказывается, растения эти редкие, с капризцем, и размножить их, как известно, ох как непросто.#$b#Кое-кто говорит, что запах этого цветка помогает вспомнить: несбывшееся вовсе не обязательно лучше того, что есть здесь и сейчас.$1",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "But honestly, I don't feel anything at all from smelling it!  But you say you mean to give it as a gift?",
-      "translation": "Но, честно говоря, я вообще ничего не чувствую, когда вдыхаю его запах! Но ты говоришь, что хочешь подарить его?",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Только я, по правде сказать, сколько ни нюхаю — ничего не чувствую! А ты, говоришь, хочешь его подарить?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "For Lewis?",
-      "translation": "Для Льюиса?",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Льюису?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Oh...$2",
@@ -850,51 +850,51 @@
     },
     {
       "source": "You know Lewis was quite the Casanova in his youth.  He made time with *all* the girls.$1",
-      "translation": "Ты знаешь, в молодости Льюис был настоящим Казановой. Он ухаживал *за всеми* девушками.$1",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Знаешь, Льюис в молодости был тот ещё сердцеед. Кружил головы *всем* девушкам подряд.$1",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "There was one girl that was special to him, but she wasn't the sort who wanted to worry about what her man was up to when her back was turned...#$b#At the time, he played like he didn't care.  He was too cool to admit that there was a girl he couldn't get - and kept chasing other girls like it didn't mean anything to him.  I've often wondered if she was the reason he never married.",
-      "translation": "Была одна девушка, которая была особенной для него, но она не была той, кто хотел бы волноваться о том, чем её парень занят, когда она не видит...#$b#Тогда он вел себя так, будто ему всё равно. Был слишком крутым, чтобы признаться, что есть девушка, которую он не может завоевать, и продолжал бегать за другими, как будто это ничего не значило. Я часто задумываюсь, может быть, она была той причиной, почему он так и не женился.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Была одна девушка, особенно ему дорогая, да только не из тех, кому охота гадать, чем там занят её кавалер у неё за спиной...#$b#Тогда он делал вид, что ему всё равно. Гордый был да лихой — где уж признать, что какая-то девушка ему не по зубам. Вот и ухлёстывал за другими, будто всё нипочём.#$b#Я частенько думаю: не из-за неё ли он так и не женился?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "But just between you and me, I think it turned out for the best for both of them.$1",
-      "translation": "Но, честно говоря, между нами, я думаю, что для них обоих всё обернулось к лучшему.$1",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Но, между нами говоря, по-моему, для них обоих всё сложилось к лучшему.$1",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Thank you for bringing my flower to Lewis...",
-      "translation": "Спасибо, что принёс мой цветок Льюису...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Спасибо, что ${отнёс^отнесла}$ мой цветок Льюису...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Since you helped Lewis, I will help with your indoor plants...",
-      "translation": "Поскольку ты помог Льюису, я помогу с твоими комнатными растениями...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "За помощь Льюису я помогу тебе с растениями в доме...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I learned how to craft an indoor well",
-      "translation": "Ты научился создавать внутренний колодец.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Теперь я знаю, как смастерить домашний колодец.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Ah!  @!  What brings you to the forest today?  Exotic mushrooms?  Fishing?",
-      "translation": "Ах! @! Что привело тебя в лес сегодня? Экзотические грибы? Рыбалка?",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Ох! @! Что привело тебя сегодня в лес? Редкие грибы ищешь? Или рыбку половить?",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "It's a good place for that.",
-      "translation": "Здесь для этого отличное место.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Места тут для этого хорошие.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Me??",
@@ -904,63 +904,63 @@
     },
     {
       "source": "Well, I guess I just like a good walk in the woods from time to time.  It cheers me up.",
-      "translation": "Ну, наверное, мне просто нравится время от времени прогуляться по лесу. Это поднимает мне настроение.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Ну, просто люблю, знаешь ли, иногда хорошенько прогуляться по лесу. Меня это бодрит.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Feeling down?  Me?  No no no.  Right as rain.",
-      "translation": "Плохо себя чувствуешь? Я? Нет-нет, все в порядке, как никогда!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Хандрю? Я? Нет-нет-нет. У меня всё лучше некуда.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "It was nice chatting with you!  I'd better get back to town!#$b#Being mayor is a 24x7 job!",
-      "translation": "Было приятно поболтать! Мне пора возвращаться в город!#$b#Быть мэром — это работа без выходных!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Приятно было поболтать! Пойду-ка я обратно в город!#$b#Быть мэром — это работа круглые сутки и без выходных!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Oh hi @!...  Nice to see you again.",
-      "translation": "О, привет @!... Рад снова тебя видеть.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "О, привет, @!.. Рад снова тебя видеть.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Me?  Feeling down?  No...",
-      "translation": "Я? Плохо себя чувствую? Нет...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Я? Хандрю? Нет...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Well, not exactly.",
-      "translation": "Ну, не совсем.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Хотя... не совсем.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I come here on those days I can't stop kicking myself for things I should have done and said but didn't.$2",
-      "translation": "Я прихожу сюда в те дни, когда не могу перестать корить себя за вещи, которые следовало бы сделать и сказать, но я этого не сделал.$2",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Я прихожу сюда в те дни, когда никак не могу перестать корить себя за то, что надо было сделать и сказать, а я так и не сделал.$2",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "So many years have passed, yet I just can't seem to let it go.",
-      "translation": "Столько лет прошло, а я все не могу отпустить это.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Столько лет прошло, а у меня всё никак из головы не идёт.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Being a bachelor at my age isn't the only way things could have turned out for me...$2",
-      "translation": "Быть холостяком в моем возрасте — это не единственный вариант того, как могла бы сложиться моя жизнь...$2",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Я ведь мог бы и не ходить в холостяках в мои-то годы...$2",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I'm not unhappy...",
-      "translation": "Я не несчастен...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Не скажу, что я несчастлив...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "But sometimes...$2",
@@ -970,111 +970,111 @@
     },
     {
       "source": "I shouldn't trouble you.  I hope you'll forgive me for dumping this on you; thanks for lending an ear.",
-      "translation": "Не хотел тебя беспокоить. Надеюсь, ты не обидишься за то, что я вывалил это на тебя. Спасибо, что выслушал.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Не стоило мне тебя этим беспокоить. Уж прости, что нагрузил тебя своими печалями. Спасибо, что ${выслушал^выслушала}$.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I should get back to town.  I'll see you around.",
-      "translation": "Мне пора возвращаться в город. Увидимся!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Пора мне возвращаться в город. Ещё увидимся.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "I think the Junimo wants to help...",
-      "translation": "Я думаю, что Джунимо хочет помочь...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Кажется, Джунимо хочет помочь...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "The Junimo wants me to give this plant to Lewis...",
-      "translation": "Джунимо хочет, чтобы я отдал это растение Льюису...",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Джунимо просит передать это растение Льюису...",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Huh...  I wonder why a plant would be of help.  Junimos work in strange ways.",
-      "translation": "Хм... Интересно, как именно это растение может помочь. Джунимо действуют необычно.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Хм... Интересно, чем тут поможет растение? Пути Джунимо неисповедимы.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "The Junimos munched a box of grapes this morning!",
-      "translation": "Джунимо полакомились коробкой изюма этим утром!",
-      "author": "github:KREZOO",
-      "ingestionDate": "2024-12-20T10:34:36.1109586-08:00"
+      "translation": "Этим утром Джунимо умяли ящик винограда!",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Normally Junimos only work where there are no villagers or monsters, as they are shy.  Turning this on allows Junimo portals to work anywhere.",
-      "translation": "Обычно Джунимо работают только в местах, где нет горожан или монстров, так как они застенчивы. Включив этот параметр, вы позволяете Порталам Джунимо работать в любом месте.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2025-01-16T16:16:01.296639-08:00"
+      "translation": "Джунимо застенчивые, поэтому обычно работают только там, где нет жителей и монстров. Если включить, порталы Джунимо будут работать где угодно.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "No Questing",
-      "translation": "Квесты отключены",
-      "author": "github:KREZOO",
-      "ingestionDate": "2025-01-16T16:16:01.296639-08:00"
+      "translation": "Без заданий",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Normally quests are required to unlock the Junimos; setting this just enables all the junimos.  To get started, craft a 'Junimo Portal' and place it down.",
-      "translation": "Обычно выполнение квестов необходимо для разблокировки Джунимо; при включении этого параметра все Джунимо становятся доступными. Чтобы начать, создайте 'Портал Джунимо' и разместите его.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2025-01-16T16:16:01.296639-08:00"
+      "translation": "Обычно, чтобы открыть Джунимо, нужно выполнять задания. С этой настройкой все Джунимо доступны сразу. Для начала смастерите портал Джунимо и поставьте его.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Allow Shipping",
-      "translation": "Разрешить продажу",
-      "author": "github:KREZOO",
-      "ingestionDate": "2025-01-16T16:16:01.296639-08:00"
+      "translation": "Разрешить отгрузку",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "If this is checked, Junimos will take artisan goods to mini-shipping bins.",
-      "translation": "Если этот параметр включён, Джунимо будут относить товары собственного производства в мини-ящики доставки.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2025-01-16T16:16:01.296639-08:00"
+      "translation": "Если включено, Джунимо будут относить ремесленные товары в мини-ящики для отгрузки.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimos are afraid of villagers; move this hut away from townspeople and hostile mobs.",
-      "translation": "Джунимо боятся горожан; переместите эту хижину подальше от жителей города и враждебных существ.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2025-01-16T16:16:01.296639-08:00"
+      "translation": "Джунимо боятся жителей долины: поставьте этот домик подальше от горожан и враждебных монстров.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "This was a Junimo Portal, but a Junimo that came out of it saw a villager, got scared, and disabled it.  It's trash now.",
-      "translation": "Это был Портал Джунимо, но один из Джунимо, который вышел из него, увидел горожанина, испугался и отключил его. Теперь это мусор.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2025-01-16T16:16:01.296639-08:00"
+      "translation": "Когда-то это был портал Джунимо, но вышедший из него Джунимо увидел кого-то из жителей, испугался и закрыл его. Теперь это просто мусор.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Abandoned Portal",
-      "translation": "Покинутый портал",
-      "author": "github:KREZOO",
-      "ingestionDate": "2025-01-16T16:16:01.296639-08:00"
+      "translation": "Заброшенный портал",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimos are not working on the {{arg0}} today.  They are scared of {{arg1}}.",
-      "translation": "Джунимо сегодня не работают над {{arg0}}. Они боятся {{arg1}}.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2025-01-16T16:16:01.296639-08:00"
+      "translation": "{{arg0}}: сегодня Джунимо не работают — их пугает {{arg1}}.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimos are not working in the {{arg0}} today.  They are scared of {{arg1}}.",
-      "translation": "Джунимо сегодня не работают в {{arg0}}. Они боятся {{arg1}}.",
-      "author": "github:KREZOO",
-      "ingestionDate": "2025-01-16T16:16:01.296639-08:00"
+      "translation": "{{arg0}}: сегодня Джунимо не работают — их пугает {{arg1}}.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Allow Playdates",
-      "translation": "Разрешить совместные игры",
+      "translation": "Разрешить игры с детьми",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "If this is checked, Junimos occasionally pop out of Junimo huts in the house to play with children.",
-      "translation": "Если эта опция включена, Джунимо время от времени выходят из домиков в доме, чтобы поиграть с детьми.",
+      "translation": "Если включено, Джунимо иногда выскакивают из домиков Джунимо внутри дома, чтобы поиграть с детьми.",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimatic",
@@ -1084,75 +1084,75 @@
     },
     {
       "source": "Junimos will work with animal-related machines like cheese presses, looms and mayonnaise machines.",
-      "translation": "Джунимо будут работать с устройствами, связанными с животноводством, такими как пресс для сыра, прялка и майонезный автомат.",
+      "translation": "Джунимо будут обслуживать машины для переработки продуктов животноводства, например прессы для сыра, прялки и майонезные автоматы.",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Crops Junimo",
-      "translation": "Урожай Джунимо",
+      "translation": "Джунимо-огородник",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "When you were a kid visiting the farm, did you ever see any of the giant cauliflowers that your grandpa grew?  I mean huge!  Like way huge!$1#$b#I only got to see them once that I can recall when my Mom took me down there one afternoon.#$b#I climbed one like a tree and my Mom got all worried.#$b#Your grandad fished me down and told my mom not to worry because magical creatures would protect me.#$b#I don't know why, I guess it's because I was just a kid, but I felt really special for a long time after that day.",
-      "translation": "Когда ты был ребёнком и посещал ферму, ты когда-нибудь видел гигантские цветные капусты, которые выращивал твой дедушка? Ну, прям гигантские! Просто огромные!$1#$b#Я видела их только один раз, когда мама привела меня туда в какой-то день.#$b#Я залезла на одну, как на дерево, и моя мама очень переживала.#$b#Твой дедушка спустил меня и сказал маме не волноваться, потому что меня будут защищать магические существа.#$b#Не знаю, почему, наверное, потому что я была ребёнком, но я долго чувствовала себя особенной после того дня.",
+      "translation": "Тебе в детстве, в гостях на ферме, не попадалась гигантская цветная капуста, которую выращивал твой дедушка? Огромная! Ну просто огроменная!$1#$b#Я, насколько помню, видела её всего один раз — мама как-то днём взяла меня туда с собой.#$b#Я залезла на кочан, как на дерево, а мама ужасно перепугалась.#$b#Твой дедушка снял меня оттуда и сказал маме не волноваться: меня, мол, защитят волшебные существа.#$b#Не знаю почему — наверное, потому, что я была совсем маленькой, — но после того дня я ещё долго чувствовала себя по-настоящему особенной.",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimos will work with crop-related machines like Kegs",
-      "translation": "Джунимо будут работать с устройствами, связанными с урожаем, такими как бочонки.",
+      "translation": "Джунимо будут работать с машинами для переработки урожая, например с бочонками.",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Fishing Junimo",
-      "translation": "Рыболовный Джунимо",
+      "translation": "Джунимо-рыбак",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimos will work with fishing-related machines like crab pots and recycling machines.",
-      "translation": "Джунимо будут работать с устройствами, связанными с рыболовством, такими как крабовые ловушки и перерабатывающие машины.",
+      "translation": "Джунимо будут работать с рыболовными машинами — например, с крабовыми ловушками и утилизационными машинами.",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Forestry Junimo",
-      "translation": "Лесной Джунимо",
+      "translation": "Джунимо-лесник",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimos will work with foraging-related machines like tappers and mushroom logs",
-      "translation": "Джунимо будут работать с устройствами, связанными со сбором природных ресурсов, такими как подсочники и грибные пни.",
+      "translation": "Джунимо будут работать с машинами для собирательства (подсочник, грибной пень и другие)",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Grow a Mystic Tree",
-      "translation": "Вырастите мистическое дерево",
+      "translation": "Мистическое дерево",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "@,^How are you doing?  I've decided to spend a night or two in the deep woods, west of Marnie's ranch.  Would you care to share a meal in the wild with me? ^   -Linus",
-      "translation": "@,^Как твои дела? Я решил провести пару ночей в глухих лесах на западе от ранчо Марни. Ты не хочешь разделить со мной ужин в дикой природе? ^   -Линус",
+      "translation": "@,^Как поживаешь? Я решил провести ночь-другую в глухом лесу к западу от ранчо Марни. Не хочешь поужинать со мной под открытым небом? ^ -Линус",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Mining Junimo",
-      "translation": "Шахтёрский Джунимо",
+      "translation": "Джунимо-шахтёр",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimos will work with mining-related machines like furnaces and geode crushers.",
-      "translation": "Джунимо будут работать с устройствами, связанными с шахтёрским делом, такими как плавильная печь и раскалыватель жеод.",
+      "translation": "Джунимо будут обслуживать машины для шахтёрской работы, например плавильные печи и раскалыватели жеод.",
       "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
     },
     {
       "source": "Junimo Huts",
@@ -1160,6 +1160,39 @@
       "author": "github:krezoo",
       "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
     },
+    {
+      "source": "Construct Junimo Huts",
+      "translation": "Строительство домиков Джунимо",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
+    },
+    {
+      "source": "Indoor Pot Junimo",
+      "translation": "Джунимо-цветовод",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
+    },
+    {
+      "source": "Junimos will harvest and water plants grown in indoor pots.",
+      "translation": "Джунимо поливают растения в садовых горшках в доме и собирают с них урожай.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
+    },
+    {
+      "source": "Keep one item",
+      "translation": "Оставлять один предмет",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
+    },
+    {
+      "source": "If this is checked, Junimos will not take the last item from a chest.",
+      "translation": "Если включено, Джунимо не будут забирать из сундука последний предмет.",
+      "author": "github:krezoo",
+      "ingestionDate": "2026-12-16T15:02:27.1559884-08:00"
+    }
+  ]
+}
+  },
     {
       "source": "Construct Junimo Huts",
       "translation": "Построить Домики Джунимо",
