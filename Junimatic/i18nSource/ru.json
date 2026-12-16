@@ -1177,18 +1177,6 @@
       "translation": "Джунимо будут собирать урожай и поливать растения, выращенные в горшках для комнатных растений.",
       "author": "github:krezoo",
       "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
-    },
-    {
-      "source": "Keep one item",
-      "translation": "Оставлять один предмет",
-      "author": "github:krezoo",
-      "ingestionDate": "2026-12-16T12:57:05.3214556-08:00"
-    },
-    {
-      "source": "If this is checked, Junimos will not take the last item from a chest.",
-      "translation": "Если включено, Джунимо не будут забирать из сундука последний предмет.",
-      "author": "github:krezoo",
-      "ingestionDate": "2026-12-16T12:57:05.3214556-08:00"
     }
   ]
 }
