@@ -1192,24 +1192,3 @@
     }
   ]
 }
-  },
-    {
-      "source": "Construct Junimo Huts",
-      "translation": "Построить Домики Джунимо",
-      "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
-    },
-    {
-      "source": "Indoor Pot Junimo",
-      "translation": "Джунимо в горшке для комнатных растений",
-      "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
-    },
-    {
-      "source": "Junimos will harvest and water plants grown in indoor pots.",
-      "translation": "Джунимо будут собирать урожай и поливать растения, выращенные в горшках для комнатных растений.",
-      "author": "github:krezoo",
-      "ingestionDate": "2025-10-19T10:50:29.9170222-07:00"
-    }
-  ]
-}
