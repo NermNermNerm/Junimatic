@@ -350,8 +350,13 @@ end warpOut");
             }
         }
 
-        public void PlacePortalRemains()
+        private void PlacePortalRemains()
         {
+            if (Game1.player != Game1.MasterPlayer)
+            {
+                return;
+            }
+            
             var farm = Game1.getFarm();
             var existing = farm.objects.Values.FirstOrDefault(o => o.QualifiedItemId == OldJunimoPortalQiid);
             if (existing is not null)
