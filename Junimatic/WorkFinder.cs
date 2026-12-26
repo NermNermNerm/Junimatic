@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Linq;
-using System.Net.Sockets;
 using Microsoft.Xna.Framework;
 using StardewModdingAPI;
 using StardewModdingAPI.Events;
@@ -15,7 +14,7 @@ namespace NermNermNerm.Junimatic
 {
     public class WorkFinder : ISimpleLog
     {
-        private record class MachineNetwork(
+        private record MachineNetwork(
             IReadOnlyDictionary<JunimoType, IReadOnlyList<GameMachine>> Machines,
             IReadOnlyList<GameStorage> Chests,
             StardewValley.Object hut,
@@ -40,12 +39,12 @@ namespace NermNermNerm.Junimatic
 
         public bool AreJunimosRaisinPowered { get; private set; }
 
-        private static readonly Point[] walkableDirections = [new Point(-1, 0), new Point(1, 0), new Point(0, -1), new Point(0, 1)];
-        private static readonly Point[] crabPotReachableDirections = [new Point(-2, 0), new Point(2, 0), new Point(0, -2), new Point(0, 2)];
+        private static readonly Point[] walkableDirections = [new(-1, 0), new(1, 0), new(0, -1), new(0, 1)];
+        private static readonly Point[] crabPotReachableDirections = [new(-2, 0), new(2, 0), new(0, -2), new(0, 2)];
         private static readonly Point[] reachableDirections = [
-            new Point(-1, -1), new Point(0, -1), new Point(1, -1),
-            new Point(-1, 0), /*new Point(0, 0),*/ new Point(1, 0),
-            new Point(-1, 1), new Point(0, 1), new Point(1, 1)];
+            new(-1, -1), new(0, -1), new(1, -1),
+            new(-1, 0), /*new (0, 0),*/ new(1, 0),
+            new(-1, 1), new(0, 1), new(1, 1)];
 
         public void Entry(ModEntry mod)
         {
@@ -55,17 +54,17 @@ namespace NermNermNerm.Junimatic
             mod.Helper.Events.GameLoop.DayStarted += this.GameLoop_DayStarted;
             mod.Helper.Events.GameLoop.TimeChanged += this.GameLoop_OnTimeChanged;
 
-            mod.Helper.Events.World.ObjectListChanged += (sender, args) =>
+            mod.Helper.Events.World.ObjectListChanged += (_, args) =>
             {
                 this.cachedNetworks.Remove(args.Location); // Invalidate the cache so it gets rebuilt next tick
                 this.LogTrace($"Invalidating network cache for {args.Location.Name} due to ObjectListChanged event (possible new/removed machines, new huts, etc.)");
             };
-            mod.Helper.Events.World.FurnitureListChanged += (sender, args) =>
+            mod.Helper.Events.World.FurnitureListChanged += (_, args) =>
             {
                 this.cachedNetworks.Remove(args.Location); // Invalidate the cache so it gets rebuilt next tick
                 this.LogTrace($"Invalidating network cache for {args.Location.Name} due to Furniture change (paths might be obstructed/cleared)");
             };
-            mod.Helper.Events.World.TerrainFeatureListChanged += (sender, args) =>
+            mod.Helper.Events.World.TerrainFeatureListChanged += (_, args) =>
             {
                 this.cachedNetworks.Remove(args.Location); // Invalidate the cache so it gets rebuilt next tick
                 this.LogTrace($"Invalidating network cache for {args.Location.Name} due to TerrainFeatureListChanged (flooring might have changed)");
@@ -74,10 +73,9 @@ namespace NermNermNerm.Junimatic
 
         private void GameLoop_OnTimeChanged(object? sender, TimeChangedEventArgs e)
         {
-            if (this.numDoJunimosCalls > 0 && ((Game1.timeOfDay % 100) % 30) == 0)
+            if (this.numDoJunimosCalls > 0 && (Game1.timeOfDay % 600) == 0)
             {
-                this.LogInfo(
-                    $"DoJunimos Performance Telemetry -- DoJunimos min: {this.minDoJunimosTime.TotalMilliseconds:0.##}ms max: {this.maxDoJunimosTime.TotalMilliseconds:0.##}ms avg: {this.totalDoJunimosTime.TotalMilliseconds / this.numDoJunimosCalls:0.##}ms");
+                this.LogTrace($"DoJunimos Performance Telemetry -- DoJunimos min: {this.minDoJunimosTime.TotalMilliseconds:0.##}ms max: {this.maxDoJunimosTime.TotalMilliseconds:0.##}ms avg: {this.totalDoJunimosTime.TotalMilliseconds / this.numDoJunimosCalls:0.##}ms");
                 this.numDoJunimosCalls = 0;
                 this.totalDoJunimosTime = TimeSpan.Zero;
                 this.maxDoJunimosTime = TimeSpan.Zero;
@@ -104,8 +102,7 @@ namespace NermNermNerm.Junimatic
                             })
                         .MaxBy(x => x.ChestCount * x.MachineCount)!;
 
-                    this.LogInfo(
-                        $"DoJunimos Performance Telemetry -- Total machines: {machineCount}. Total chests: {chestCount}. Most expensive-looking network is in `{worst.Location.Name}': Machines: {worst.MachineCount} Chests: {worst.ChestCount}");
+                    this.LogTrace($"DoJunimos Performance Telemetry -- Total machines: {machineCount}. Total chests: {chestCount}. Most expensive-looking network is in `{worst.Location.Name}': Machines: {worst.MachineCount} Chests: {worst.ChestCount}");
                 }
             }
         }
@@ -302,10 +299,8 @@ namespace NermNermNerm.Junimatic
                 return false;
             }
 
-            if (!this.alreadyDisabledLocations.Contains(location))
+            if (this.alreadyDisabledLocations.Add(location))
             {
-                this.alreadyDisabledLocations.Add(location);
-
                 if (location.Objects.Values.Any(o => o.QualifiedItemId == UnlockPortal.JunimoPortalQiid))
                 {
                     this.LogInfo($"Junimos are not working at {location.Name} on day {Game1.Date.TotalDays}.  They are scared of {scaryVillager.Name}.");
@@ -484,7 +479,7 @@ namespace NermNermNerm.Junimatic
                 result.AddRange(WorkFinder.TryBuildNetworks(map, portal));
             }
 
-            this.LogInfo($"WorkFinder.BuildNetwork for {location.Name} took {watch.ElapsedMilliseconds}ms");
+            this.LogTrace($"WorkFinder.BuildNetwork for {location.Name} took {watch.ElapsedMilliseconds}ms");
             return result;
         }
 
@@ -678,7 +673,7 @@ namespace NermNermNerm.Junimatic
                             if (machine.IsAwaitingPickup)
                             {
                                 // Try and find a chest to tote it to
-                                var preferredChest = knownChests.FirstOrDefault(chest => chest.IsPreferredStorageForMachinesOutput(machine));
+                                var preferredChest = knownChests.FirstOrDefault(c => c.IsPreferredStorageForMachinesOutput(machine));
                                 if (preferredChest is not null)
                                 {
                                     return new JunimoAssignment(projectType, location, portal, originTile, machine, preferredChest, itemsToRemoveFromChest: null);
@@ -883,7 +878,7 @@ namespace NermNermNerm.Junimatic
             landingPos.Y -= 64;
             landingPos.X -= 16;
             float scale = 0.15f;
-            TemporaryAnimatedSprite? dustTas = new(
+            TemporaryAnimatedSprite dustTas = new(
                 textureName: Game1.animationsName,
                 sourceRect: new Rectangle(0, 256, 64, 64),
                 animationInterval: 120f,

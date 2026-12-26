@@ -318,7 +318,7 @@ namespace NermNermNerm.Junimatic
             {
                 if (Enum.TryParse(modAssignment, true, out JunimoType junimoType))
                 {
-                    ModEntry.Instance.LogInfo($"JobAssignment: {this.Machine.DisplayName} can be handled by {junimoType} because of CustomData");
+                    ModEntry.Instance.LogTrace($"JobAssignment: {this.Machine.DisplayName} can be handled by {junimoType} because of CustomData");
                     return [junimoType];
                 }
                 else
@@ -383,7 +383,7 @@ namespace NermNermNerm.Junimatic
                     {
                         if (trigger.RequiredTags is not null && HasMatchingTag(projectType, trigger.RequiredTags))
                         {
-                            ModEntry.Instance.LogInfo($"JobAssignment: {this.Machine.DisplayName} can be handled by {projectType} because of tags: {string.Join(',', trigger.RequiredTags)}");
+                            ModEntry.Instance.LogTrace($"JobAssignment: {this.Machine.DisplayName} can be handled by {projectType} because of tags: {string.Join(',', trigger.RequiredTags)}");
                             isCompatible = true;
                             break;
                         }
@@ -397,7 +397,7 @@ namespace NermNermNerm.Junimatic
                             }
                             else if (IsCategoryCompatibleWithProject(projectType, itemData.Category))
                             {
-                                ModEntry.Instance.LogInfo($"JobAssignment: {this.Machine.DisplayName} can be handled by {projectType} because of trigger category: {itemData.Category}");
+                                ModEntry.Instance.LogTrace($"JobAssignment: {this.Machine.DisplayName} can be handled by {projectType} because of trigger category: {itemData.Category}");
                                 isCompatible = true;
                                 break;
                             }
@@ -422,7 +422,7 @@ namespace NermNermNerm.Junimatic
                                 }
                                 else if (IsCategoryCompatibleWithProject(projectType, itemData.Category))
                                 {
-                                    ModEntry.Instance.LogInfo($"JobAssignment: {this.Machine.DisplayName} can be handled by {projectType} because of OutputItem category: {itemData.Category}");
+                                    ModEntry.Instance.LogTrace($"JobAssignment: {this.Machine.DisplayName} can be handled by {projectType} because of OutputItem category: {itemData.Category}");
                                     isCompatible = true;
                                     break;
                                 }
@@ -447,12 +447,12 @@ namespace NermNermNerm.Junimatic
 
             if (compatibleTypes.Any())
             {
-                ModEntry.Instance.LogInfo($"JobAssignment: {this.Machine.DisplayName} - {this.Machine.ItemId} projects: {string.Join(",", compatibleTypes)}");
+                ModEntry.Instance.LogTrace($"JobAssignment: {this.Machine.DisplayName} - {this.Machine.ItemId} projects: {string.Join(",", compatibleTypes)}");
                 return compatibleTypes;
             }
             else if (hasArtisanCategory)
             {
-                ModEntry.Instance.LogInfo($"JobAssignment: {this.Machine.DisplayName} - {this.Machine.ItemId} doesn't have a clear distinguisher, but items are artisan, so going with Animals,Crops");
+                ModEntry.Instance.LogTrace($"JobAssignment: {this.Machine.DisplayName} - {this.Machine.ItemId} doesn't have a clear distinguisher, but items are artisan, so going with Animals,Crops");
                 return [JunimoType.Animals, JunimoType.Crops];
             }
             else
