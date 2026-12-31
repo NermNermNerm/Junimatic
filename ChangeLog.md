@@ -10,3 +10,8 @@ Recorded on nexusmods
 * Updated the Korean translation (Thanks to @nicenonice)
 ## 2.2.1
 * Actually fix the Android problem I thought was fixed two versions ago.
+## 2.2.2
+* Updated Japanese and Russian translations (Thanks Mitekano23 & Krezoo!)
+* Reduced spamminess of performance logging.
+* Fixed multiple Abandoned Junimo Huts getting placed in multiplayer.
+* Made Lewis' secret woods events only happen in daytime.
