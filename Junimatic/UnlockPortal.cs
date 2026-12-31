@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using System.Text.RegularExpressions;
 using Microsoft.Xna.Framework;
 using StardewModdingAPI;
 using StardewModdingAPI.Events;
@@ -73,7 +74,7 @@ namespace NermNermNerm.Junimatic
             mod.PetFindsThings.AddObjectFinder(OldJunimoPortalQiid, .02);
         }
 
-        public bool IsUnlocked => Game1.MasterPlayer.eventsSeen.Contains(JunimoPortalDiscoveryEvent);
+        public bool IsUnlocked => ModEntry.Config.EnableWithoutQuests || Game1.MasterPlayer.eventsSeen.Contains(JunimoPortalDiscoveryEvent);
 
         private void Player_InventoryChanged(object? sender, InventoryChangedEventArgs e)
         {
@@ -310,7 +311,7 @@ end warpOut");
         private void GameLoop_DayEnding(object? sender, DayEndingEventArgs e)
         {
             if (Game1.isRaining
-                && Game1.IsMasterGame
+                && Game1.player.IsMainPlayer
                 && Game1.Date.TotalDays >= 7
                 && !Game1.MasterPlayer.modData.ContainsKey(ModDataKey_PlacedOldPortal)
                 && !this.IsUnlocked
@@ -322,32 +323,48 @@ end warpOut");
 
         private void GameLoop_DayStarted(object? sender, DayStartedEventArgs e)
         {
-            if (ModEntry.Config.EnableWithoutQuests
-                && Game1.player.IsMainPlayer
-                && !Game1.player.questLog.Any(q => q.id.Value == OldJunimoPortalQuest)
-                && !this.IsUnlocked)
+            if (this.IsUnlocked)
             {
                 Game1.player.craftingRecipes.TryAdd(JunimoPortalRecipe, 0);
                 Game1.player.craftingRecipes.TryAdd(UnlockPots.IndoorWellRecipeId, 0);
             }
-            else if (Game1.MasterPlayer.modData.ContainsKey(ModDataKey_PlacedOldPortal)
-                && !Game1.MasterPlayer.modData.ContainsKey(ModDataKey_AlertedPlayer)
+
+            if (Game1.IsMasterGame
+                && Game1.MasterPlayer.modData.ContainsKey(ModDataKey_PlacedOldPortal)
+                && !Game1.player.modData.ContainsKey(ModDataKey_AlertedPlayer)
                 && !Game1.isRaining)
             {
+                // This message only hits the host player and any farmhands in split-screen.
+                // Making this work multiplayer is gonna be quite a PITA.  It can't be something
+                // as simple as running the above code, because both moddata and the map may
+                // not get sync'ed until after the DayStarted event.  Further, they might join
+                // for the very first time in the middle of the first day - then they'd ask
+                // "err, what storm?"  I can't think of any way to fix this that don't seem
+                // a little bit heroic relative to the amount of playability gain.
                 Game1.addHUDMessage(new HUDMessage(L("That was some storm!  I wonder if the rain washed the mud off of any of Grandpa's old stuff!"), HUDMessage.defaultTime*3) { noIcon = true });
-                Game1.MasterPlayer.modData[ModDataKey_AlertedPlayer] = Game1.Date.TotalDays.ToString();
+                Game1.player.modData[ModDataKey_AlertedPlayer] = Game1.Date.TotalDays.ToString();
             }
 
-            if (Game1.MasterPlayer.modData.ContainsKey(ModDataKey_PlacedOldPortal) // The portal was placed in the past
-                && !this.IsUnlocked                                                    // the player hasn't completed the quest
-                && !Game1.player.questLog.Any(q => q.id.Value == OldJunimoPortalQuest) // the player isn't on the quest
-                && !Game1.getFarm().objects.Values.Any(o => o.QualifiedItemId == OldJunimoPortalQiid) // The portal isn't on the farm
-                && !IsItemInGameAnywhere(OldJunimoPortalQiid)) // and another player didn't stash it in a chest for the master player
-            {
-                this.LogInfo($"The old portal seems to have been destroyed.  Placing a new copy.");
-                // Then re-create the quest-starter portal
-                this.PlacePortalRemains();
-            }
+            // There used to be code here to re-create the hut, but I'm not too pleased with it.
+            // Reasons why folks might not have picked it up yet:
+            //  1) It's just not the player's top priority.
+            //  2) It spawned somewhere unreachable because the map has unreachable spots.
+            //  3) A farmhand grabbed it and hasn't reconnected.
+            //  more?
+            //
+            // Perhaps we should just go ahead and spawn one every week after the first one drops
+            // up to some sort of maximum (in case maybe somebody has the mod as part of a mod pack
+            // and just doesn't care about it).
+            //
+            // But if a player is running mods, they really shouldn't be above cheating things in.
+            // There have been a few "I can't find the thingie!" reports, but they're often followed-up
+            // with "Oh I found it now!" comments.
+            //
+            // Idunno.  It could be that the play would simply be to place more than one down in the
+            // first place, then delete any spares when the quest completes.
+            //
+            // Might make sense to remove the protected-quest-item flags off of them so that other
+            // players can do the event or delete the items as they wish.
         }
 
         private void PlacePortalRemains()
@@ -356,7 +373,7 @@ end warpOut");
             {
                 return;
             }
-            
+
             var farm = Game1.getFarm();
             var existing = farm.objects.Values.FirstOrDefault(o => o.QualifiedItemId == OldJunimoPortalQiid);
             if (existing is not null)

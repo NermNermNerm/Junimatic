@@ -444,7 +444,7 @@ speak Linus ""As to what happened next, well, you'd best see for yourself.  Plea
 
 move Linus 0 -2 0 true
 move farmer 0 -2 0 true
-{SetExitLocationCommand} UndergroundMine60 12 10 
+{SetExitLocationCommand} UndergroundMine60 12 10
 end fade
 ");
         }

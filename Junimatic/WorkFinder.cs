@@ -56,18 +56,19 @@ namespace NermNermNerm.Junimatic
 
             mod.Helper.Events.World.ObjectListChanged += (_, args) =>
             {
+                // Commenting out traces because they seem too spammy. We'll see if it comes back to haunt me.
                 this.cachedNetworks.Remove(args.Location); // Invalidate the cache so it gets rebuilt next tick
-                this.LogTrace($"Invalidating network cache for {args.Location.Name} due to ObjectListChanged event (possible new/removed machines, new huts, etc.)");
+                // this.LogTrace($"Invalidating network cache for {args.Location.Name} due to ObjectListChanged event (possible new/removed machines, new huts, etc.)");
             };
             mod.Helper.Events.World.FurnitureListChanged += (_, args) =>
             {
                 this.cachedNetworks.Remove(args.Location); // Invalidate the cache so it gets rebuilt next tick
-                this.LogTrace($"Invalidating network cache for {args.Location.Name} due to Furniture change (paths might be obstructed/cleared)");
+                // this.LogTrace($"Invalidating network cache for {args.Location.Name} due to Furniture change (paths might be obstructed/cleared)");
             };
             mod.Helper.Events.World.TerrainFeatureListChanged += (_, args) =>
             {
                 this.cachedNetworks.Remove(args.Location); // Invalidate the cache so it gets rebuilt next tick
-                this.LogTrace($"Invalidating network cache for {args.Location.Name} due to TerrainFeatureListChanged (flooring might have changed)");
+                // this.LogTrace($"Invalidating network cache for {args.Location.Name} due to TerrainFeatureListChanged (flooring might have changed)");
             };
         }
 
@@ -479,7 +480,10 @@ namespace NermNermNerm.Junimatic
                 result.AddRange(WorkFinder.TryBuildNetworks(map, portal));
             }
 
-            this.LogTrace($"WorkFinder.BuildNetwork for {location.Name} took {watch.ElapsedMilliseconds}ms");
+            if (watch.ElapsedMilliseconds > 15)
+            {
+                this.LogTrace($"WorkFinder.BuildNetwork for {location.Name} took {watch.ElapsedMilliseconds}ms");
+            }
             return result;
         }
 

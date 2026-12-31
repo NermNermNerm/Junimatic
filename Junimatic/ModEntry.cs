@@ -156,6 +156,14 @@ namespace NermNermNerm.Junimatic
 
         public void WriteToLog(string message, LogLevel level, bool isOnceOnly)
         {
+            #if DEBUG
+            // Ensure that trace output gets displayed all the time in debug builds.
+            if (level == LogLevel.Trace)
+            {
+                level = LogLevel.Debug;
+            }
+            #endif
+
             if (isOnceOnly)
             {
                 this.Monitor.LogOnce(message, level);
